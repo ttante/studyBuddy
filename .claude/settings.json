@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm *)",
+      "Bash(docker compose *)",
+      "Bash(docker exec *)",
+      "Bash(curl *)",
+      "Bash(kill *)",
+      "Bash(pgrep *)",
+      "Bash(lsof *)",
+      "Bash(until *)",
+      "Bash(cat /tmp/*)",
+      "Bash(PACK_ID=*)",
+      "Bash(USER_ID=*)",
+      "Bash(RESP=*)",
+      "Write(/home/tyler/reps/studyBuddy/*)",
+      "Edit(/home/tyler/reps/studyBuddy/*)"
+    ]
+  }
+}

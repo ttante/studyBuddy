@@ -1,0 +1,14 @@
+{
+  "name": "studybuddy",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "dev:server": "pnpm --filter server dev",
+    "dev:worker": "pnpm --filter worker dev",
+    "dev:client": "pnpm --filter client dev"
+  }
+}

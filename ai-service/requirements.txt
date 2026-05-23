@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+structlog==25.3.0
+prometheus-client==0.21.1
+sentence-transformers==4.1.0
+nltk==3.9.4
+tiktoken==0.13.0
