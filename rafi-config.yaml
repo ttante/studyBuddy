@@ -1,0 +1,63 @@
+appName: studybuddy
+timezone: America/Chicago
+stack:
+  frontend: React with TypeScript
+  backend: Python and Node.js
+  database: PostgreSQL
+  cloud: AWS
+  packageManager: pnpm
+flags:
+  hasFrontend: true
+  usesAI: true
+  runsInCloud: true
+harness:
+  targets:
+    - claude
+    - codex
+  qa: true
+agent_files:
+  mode: update
+  codex: ./AGENTS.md
+  claude: ./CLAUDE.md
+agents:
+  builder:
+    artifact_source: rafi
+    claude: ./.claude/agents/builder.md
+    codex: ./.codex/agents/builder.toml
+  qa:
+    artifact_source: rafi
+    claude: ./.claude/agents/qa.md
+    codex: ./.codex/agents/qa.toml
+  planner:
+    artifact_source: rafi
+    claude: ./.claude/agents/planner.md
+    codex: ./.codex/agents/planner.toml
+  ticket-maker:
+    artifact_source: rafi
+    claude: ./.claude/agents/ticket-maker.md
+    codex: ./.codex/agents/ticket-maker.toml
+skills:
+  better-sqlite3-rebuild:
+    artifact_source: rafi
+    claude: ./.claude/skills/better-sqlite3-rebuild/SKILL.md
+    codex: ./.agents/skills/better-sqlite3-rebuild/SKILL.md
+  grill-me:
+    artifact_source: rafi
+    claude: ./.claude/skills/grill-me/SKILL.md
+    codex: ./.agents/skills/grill-me/SKILL.md
+  improve-codebase-architecture:
+    artifact_source: rafi
+    claude: ./.claude/skills/improve-codebase-architecture/SKILL.md
+    codex: ./.agents/skills/improve-codebase-architecture/SKILL.md
+  prd-to-issues:
+    artifact_source: rafi
+    claude: ./.claude/skills/prd-to-issues/SKILL.md
+    codex: ./.agents/skills/prd-to-issues/SKILL.md
+  tdd:
+    artifact_source: rafi
+    claude: ./.claude/skills/tdd/SKILL.md
+    codex: ./.agents/skills/tdd/SKILL.md
+  write-a-prd:
+    artifact_source: rafi
+    claude: ./.claude/skills/write-a-prd/SKILL.md
+    codex: ./.agents/skills/write-a-prd/SKILL.md

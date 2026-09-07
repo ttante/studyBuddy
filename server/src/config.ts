@@ -5,6 +5,8 @@ const schema = z.object({
   PORT: z.coerce.number().int().positive().default(3000),
   DATABASE_URL: z.string().url(),
   REDIS_URL: z.string().url(),
+  JWT_SECRET: z.string().min(32).default("dev-secret-must-be-changed-in-production!!"),
+  CORS_ORIGIN: z.string().default("http://localhost:5173"),
 });
 
 const result = schema.safeParse(process.env);

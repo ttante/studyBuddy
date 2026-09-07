@@ -8,7 +8,7 @@ export interface Chunk {
 }
 
 // Per-output-type retrieval query strings used for semantic + keyword search.
-const RETRIEVAL_QUERIES: Record<string, string> = {
+export const RETRIEVAL_QUERIES: Record<string, string> = {
   flashcards:    "key facts concepts definitions important terms",
   glossary:      "technical terms jargon definitions vocabulary",
   mcq:           "important concepts principles facts to test understanding",
@@ -73,7 +73,7 @@ async function keywordSearch(
 }
 
 // Reciprocal Rank Fusion: score = Σ 1/(k + rank_i), k=60 is standard.
-function rrfMerge(
+export function rrfMerge(
   semResults: Map<string, { chunk: Chunk; rank: number }>,
   kwResults:  Map<string, { chunk: Chunk; rank: number }>,
   k = 60,

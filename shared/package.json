@@ -4,15 +4,24 @@
   "version": "0.1.0",
   "type": "module",
   "exports": {
-    ".": "./src/index.ts"
+    ".": "./src/index.ts",
+    "./test": "./src/test/index.ts"
   },
   "dependencies": {
     "bullmq": "^5.51.1",
     "drizzle-orm": "^0.45.2",
     "postgres": "^3.4.5"
   },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
   "devDependencies": {
     "@types/node": "^20.17.10",
-    "typescript": "^5.7.3"
+    "@vitest/coverage-v8": "^4.1.7",
+    "msw": "^2.14.6",
+    "typescript": "^5.7.3",
+    "vitest": "^4.1.7"
   }
 }

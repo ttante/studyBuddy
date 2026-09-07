@@ -28,7 +28,17 @@
       "Bash(python3 -c \"print\\('x' * 100001\\)\")",
       "Bash(echo \"exit: $?\")",
       "Bash(grep -n \"^##\\\\|^###\\\\|^---$\" /home/tyler/reps/studyBuddy/docs/tickets.md)",
-      "Bash(ps *)"
+      "Bash(ps *)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -m pip install pytest pytest-asyncio httpx pytest-cov hypothesis)",
+      "Bash(/home/tyler/.local/bin/uv pip *)",
+      "Bash(.venv/bin/pytest *)",
+      "Bash(DATABASE_URL=postgresql://studybuddy:localdev@localhost:5432/studybuddy_test node *)",
+      "Bash(DATABASE_URL_TEST=postgresql://studybuddy:localdev@localhost:5432/studybuddy_test pnpm --filter @studybuddy/shared test)",
+      "Bash(npx playwright *)",
+      "Bash(python -c \"from httpx import AsyncClient, ASGITransport; help\\(ASGITransport.__init__\\)\")",
+      "Bash(python3 -c \"import httpx; import inspect; print\\(inspect.getsource\\(httpx.ASGITransport.__init__\\)\\)\")",
+      "Bash(.venv/bin/python -m pytest tests/test_embed.py tests/test_chunk.py -v)"
     ]
   }
 }
